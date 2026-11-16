@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Backend Node.js + Express — Bài tập tuần 11
 
 ## 1. Mục tiêu
@@ -88,3 +89,13 @@ Tài khoản admin không được tạo qua endpoint đăng ký công khai. Khi
 - [ ] Tài xế truy cập API tài xế thành công.
 - [ ] Tài xế bị từ chối khi truy cập API admin (403).
 - [ ] Có URL Render và ảnh chụp kết quả kiểm thử.
+=======
+# techh-upp
+241A010260 - Bành Kiến Quốc - Đã xác nhận tài khoản github 
+
+241A010473 - Nguyễn Duy - Đã xác nhận tải khoản Github
+
+241A010018 - Hà Quang Minh - Đã xác nhận tải khoản Github
+
+241A010888 - Nguyễn ngọc sang - Đã xác nhận tải khoản Github
+>>>>>>> 1c0fd69997ccdba9b8fc39ecf3eafcd8fad81b80
