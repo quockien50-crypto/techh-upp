@@ -1,0 +1,75 @@
+class Trip {
+  const Trip({
+    required this.id,
+    required this.driverName,
+    required this.vehiclePlate,
+    required this.route,
+    required this.status,
+    required this.scheduledAt,
+    required this.currentKm,
+    this.startKm,
+    this.endKm,
+  });
+
+  final String id;
+  final String driverName;
+  final String vehiclePlate;
+  final String route;
+  final String status;
+  final DateTime scheduledAt;
+  final double currentKm;
+  final double? startKm;
+  final double? endKm;
+
+  factory Trip.fromJson(Map<String, dynamic> json) {
+    return Trip(
+      id: json['id'] as String,
+      driverName: json['driverName'] as String,
+      vehiclePlate: json['vehiclePlate'] as String,
+      route: json['route'] as String,
+      status: json['status'] as String,
+      scheduledAt: DateTime.parse(json['scheduledAt'] as String),
+      currentKm: (json['currentKm'] as num).toDouble(),
+      startKm: (json['startKm'] as num?)?.toDouble(),
+      endKm: (json['endKm'] as num?)?.toDouble(),
+    );
+  }
+
+  Map<String, dynamic> toJson() {
+    return {
+      'id': id,
+      'driverName': driverName,
+      'vehiclePlate': vehiclePlate,
+      'route': route,
+      'status': status,
+      'scheduledAt': scheduledAt.toIso8601String(),
+      'currentKm': currentKm,
+      'startKm': startKm,
+      'endKm': endKm,
+    };
+  }
+
+  Trip copyWith({
+    String? id,
+    String? driverName,
+    String? vehiclePlate,
+    String? route,
+    String? status,
+    DateTime? scheduledAt,
+    double? currentKm,
+    double? startKm,
+    double? endKm,
+  }) {
+    return Trip(
+      id: id ?? this.id,
+      driverName: driverName ?? this.driverName,
+      vehiclePlate: vehiclePlate ?? this.vehiclePlate,
+      route: route ?? this.route,
+      status: status ?? this.status,
+      scheduledAt: scheduledAt ?? this.scheduledAt,
+      currentKm: currentKm ?? this.currentKm,
+      startKm: startKm ?? this.startKm,
+      endKm: endKm ?? this.endKm,
+    );
+  }
+}
