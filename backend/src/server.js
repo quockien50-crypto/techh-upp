@@ -1,9 +1,16 @@
 
-app.get("/", (_req, res) => {
+const app = require("./app");
+
+const PORT = process.env.PORT || 3000;
+
+app.get("/", (req, res) => {
   res.json({
-    message: "Tech Up - Backend API is running",
-    project: "Quan ly doi xe va bao duong van tai",
-    status: "success",
-    version: "1.0.0"
+    name: "Tech Up API - He thong quan ly doi xe va bao duong",
+    version: "1.0.0",
+    status: "Live"
   });
+});
+
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`Server is running on port ${PORT}`);
 });
