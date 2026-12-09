@@ -12,7 +12,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-// API trang chủ
+// Trang chủ
 app.get("/", (_req, res) => {
   res.json({
     message: "Tech Up - Backend API is running",
@@ -22,7 +22,7 @@ app.get("/", (_req, res) => {
   });
 });
 
-// API kiểm tra trạng thái
+// Kiểm tra trạng thái
 app.get("/health", (_req, res) => {
   res.status(200).json({
     status: "OK",
@@ -31,19 +31,13 @@ app.get("/health", (_req, res) => {
   });
 });
 
-// API xác thực
+// Các API
 app.use("/api/auth", authRoutes);
-
-// API quản trị viên
 app.use("/api/admin", adminRoutes);
-
-// API tài xế
 app.use("/api/driver", driverRoutes);
-
-// API quản lý phương tiện
 app.use("/api/vehicles", vehicleRoutes);
 
-// Xử lý lỗi tập trung
+// Xử lý lỗi
 app.use((err, _req, res, _next) => {
   console.error(err);
 
@@ -56,4 +50,3 @@ app.use((err, _req, res, _next) => {
 });
 
 module.exports = app;
-```
