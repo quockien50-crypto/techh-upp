@@ -1,4 +1,4 @@
-
+```javascript
 const express = require("express");
 const cors = require("cors");
 
@@ -18,14 +18,7 @@ app.get("/", (_req, res) => {
     message: "Tech Up - Backend API is running",
     project: "Quan ly doi xe va bao duong van tai",
     status: "success",
-    version: "1.0.0",
-    endpoints: [
-      "/health",
-      "/api/auth",
-      "/api/admin",
-      "/api/driver",
-      "/api/vehicles"
-    ]
+    version: "1.0.0"
   });
 });
 
@@ -63,3 +56,4 @@ app.use((err, _req, res, _next) => {
 });
 
 module.exports = app;
+```
