@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F4F8"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <!-- BANNER -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="190dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="20dp"
+            android:background="#102A43">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🚚"
+                android:textSize="55sp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="FLEET MANAGEMENT"
+                android:textColor="#FFFFFF"
+                android:textSize="25sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="HỆ THỐNG QUẢN LÝ ĐỘI XE VẬN TẢI"
+                android:textColor="#BFD7EA"
+                android:textSize="12sp"/>
+
+        </LinearLayout>
+
+        <!-- LOI CHAO -->
+        <TextView
+            android:id="@+id/tvWelcome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="XIN CHÀO ADMIN 👋"
+            android:textColor="#102A43"
+            android:textSize="24sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Tổng quan hoạt động doanh nghiệp"
+            android:textColor="#627D98"
+            android:textSize="14sp"/>
+
+        <!-- THE TONG QUAN -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="#FFFFFF"
+            android:elevation="4dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="QUẢN LÝ ĐỘI XE"
+                android:textColor="#1565C0"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Theo dõi phương tiện, tài xế, nhiên liệu và lịch bảo dưỡng trên cùng một hệ thống."
+                android:textColor="#627D98"
+                android:textSize="14sp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="● QUẢN LÝ   ● THEO DÕI   ● BÁO CÁO"
+                android:textColor="#16845B"
+                android:textSize="12sp"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+
+        <!-- TIEU DE CHUC NANG -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:text="CHỨC NĂNG QUẢN LÝ"
+            android:textColor="#102A43"
+            android:textSize="19sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="Chọn chức năng bạn muốn sử dụng"
+            android:textColor="#829AB1"
+            android:textSize="13sp"/>
+
+        <!-- HANG 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnVehicle"
+                android:layout_width="0dp"
+                android:layout_height="135dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="#FFFFFF"
+                android:elevation="4dp"
+                android:gravity="center"
+                android:padding="10dp"
+                android:text="🚛\n\nQUẢN LÝ\nĐỘI XE"
+                android:textColor="#1565C0"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textAllCaps="false"/>
+
+            <Button
+                android:id="@+id/btnDriver"
+                android:layout_width="0dp"
+                android:layout_height="135dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="#FFFFFF"
+                android:elevation="4dp"
+                android:gravity="center"
+                android:padding="10dp"
+                android:text="👨‍✈️\n\nQUẢN LÝ\nTÀI XẾ"
+                android:textColor="#16845B"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textAllCaps="false"/>
+
+
+        </LinearLayout>
+
+        <!-- HANG 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnMaintenance"
+                android:layout_width="0dp"
+                android:layout_height="135dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="#FFFFFF"
+                android:elevation="4dp"
+                android:gravity="center"
+                android:padding="10dp"
+                android:text="🔧\n\nQUẢN LÝ\nBẢO DƯỠNG"
+                android:textColor="#E67E22"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textAllCaps="false"/>
+
+            <Button
+                android:id="@+id/btnFuel"
+                android:layout_width="0dp"
+                android:layout_height="135dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="#FFFFFF"
+                android:elevation="4dp"
+                android:gravity="center"
+                android:padding="10dp"
+                android:text="⛽\n\nTHEO DÕI\nNHIÊN LIỆU"
+                android:textColor="#7B61A8"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textAllCaps="false"/>
+
+        </LinearLayout>
+
+        <!-- HANG 3 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnAlert"
+                android:layout_width="0dp"
+                android:layout_height="135dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="#FFFFFF"
+                android:elevation="4dp"
+                android:gravity="center"
+                android:padding="10dp"
+                android:text="🔔\n\nCẢNH BÁO\nĐĂNG KIỂM"
+                android:textColor="#C0392B"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textAllCaps="false"/>
+
+            <Button
+                android:id="@+id/btnReport"
+                android:layout_width="0dp"
+                android:layout_height="135dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="#FFFFFF"
+                android:elevation="4dp"
+                android:gravity="center"
+                android:padding="10dp"
+                android:text="📊\n\nBÁO CÁO\nCHI PHÍ"
+                android:textColor="#34495E"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textAllCaps="false"/>
+
+        </LinearLayout>
+
+        <!-- BAO CAO CSV -->
+        <Button
+            android:id="@+id/btnCsvReport"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="14dp"
+            android:backgroundTint="#16845B"
+            android:text="📥 XUẤT BÁO CÁO CHI PHÍ RA FILE CSV"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textAllCaps="false"/>
+
+        <!-- DANG XUAT -->
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="25dp"
+            android:layout_marginBottom="20dp"
+            android:backgroundTint="#102A43"
+            android:text="ĐĂNG XUẤT"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"/>
+
+        <!-- FOOTER -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginBottom="15dp"
+            android:text="TECH UP  |  FLEET MANAGEMENT"
+            android:textColor="#829AB1"
+            android:textSize="12sp"/>
+
+    </LinearLayout>
+
+</ScrollView>
+
